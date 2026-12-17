@@ -1,94 +1,74 @@
-<p align="center">
-  <img src="https://i.ibb.co/NnFRdWxm/upload-1771680267489-4b4129c8-jpg.jpg" alt="Dave-X" width="300"/>
-</p>
-
-<p align="center">
-  <a href="https://davextechwebservice.zone.id/">
-    <img src="https://img.shields.io/badge/Pair_Site-Get_Code-purple?style=for-the-badge&logo=whatsapp" alt="Pair Site" width="200">
-  </a>
-
-  <a href="https://github.com/DaveTech-Incr/DAVE-X/fork">
-    <img src="https://img.shields.io/badge/Fork-DAVE--X-blue?style=for-the-badge&logo=github" alt="Fork DAVE-X" width="200">
-  </a>
-
-  <a href="https://github.com/DaveTech-Incr/DAVE-X/archive/refs/heads/main.zip">
-    <img src="https://img.shields.io/badge/Download-Zip-green?style=for-the-badge&logo=download" alt="Direct Download ZIP" width="200">
-  </a>
-</p>
-
-## 📡 DEPLOYMENT SITES
-
-<p align="center">Deploy your <strong>DAVE-X Bot</strong> with one click on your favorite hosting platforms.</p>
-
 <div align="center">
-  <table>
-    <tr>
-      <!-- Heroku -->
-      <td><a href="https://dashboard.heroku.com/new?template=https://github.com/DaveTech-Incr/DAVE-X" target="_blank">
-  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=rocket&logoColor=white"/>
-</a></td>
-      <!-- Replit -->
-      <td><a href="https://replit.com/github/DaveTech-Incr/DAVE-X" target="_blank"><img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white&labelColor=000000"/></a></td>
-    </tr>
-    <tr>
-      <!-- Koyeb -->
-      <td><a href="https://app.koyeb.com/deploy?type=git&repository=github.com/DaveTech-Incr/DAVE-X" target="_blank"><img src="https://img.shields.io/badge/Koyeb-FF009D?style=for-the-badge&logo=koyeb&logoColor=white&labelColor=000000"/></a></td>
-      <!-- Railway -->
-      <td><a href="https://railway.app/new/template?template=https://github.com/DaveTech-Incr/DAVE-X" target="_blank"><img src="https://img.shields.io/badge/Railway-FF8700?style=for-the-badge&logo=railway&logoColor=white&labelColor=000000"/></a></td>
-    </tr>
-    <tr>
-      <!-- Render -->
-      <td><a href="https://render.com/deploy?repo=https://github.com/DaveTech-Incr/DAVE-X" target="_blank"><img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white&labelColor=000000&color=007FFF"/></a></td>
-      <!-- Netlify -->
-      <td><a href="https://app.netlify.com/start/deploy?repository=https://github.com/DaveTech-Incr/DAVE-X" target="_blank"><img src="https://img.shields.io/badge/Netlify-CC00FF?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=000000"/></a></td>
-    </tr>
-    <tr>
-      <!-- Katabump (spanning both columns) -->
-      <td colspan="2" align="center"><a href="https://dashboard.katabump.com/auth/login#ce51a9" target="_blank"><img src="https://img.shields.io/badge/Katabump-FF6B6B?style=for-the-badge&logo=cloudflare&logoColor=white"/></a></td>
-    </tr>
-  8宫
+
+# DAVE-X
+
+**A fast, simple WhatsApp bot — host it anywhere in minutes.**
+
+[![Node](https://img.shields.io/badge/Node-%E2%89%A522-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Platform](https://img.shields.io/badge/Platform-Anywhere-111111?style=flat-square)](#deploy)
+[![Channel](https://img.shields.io/badge/WhatsApp-Channel-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbBg1P04dTnHggguA719)
+
 </div>
 
-## 🎥 TUTORIAL
+---
 
-<p align="center">
-  <a href="https://youtu.be/wJKMV0BSqpE?si=6Y11rPD0t2ykoxB8" target="_blank">
-    <img src="https://img.shields.io/badge/Watch-Tutorial-red?style=for-the-badge&logo=youtube&logoColor=white" width="200">
-  </a>
-</p>
+## Pair links
 
-<p align="center">
-  <strong>How to deploy DAVE-X on panel in 2026</strong><br>
-  Step-by-step video guide to help you get your bot running smoothly.
-</p>
+Pair your number and copy the session ID:
 
-<p align="center">
-  <a href="https://youtu.be/wJKMV0BSqpE?si=6Y11rPD0t2ykoxB8" target="_blank">
-    <img src="https://img.shields.io/badge/▶️_Click_Here_to_Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="300">
-  </a>
-</p>
+[![Server 1](https://img.shields.io/badge/Server-1-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://davextechwebservice.zone.id/)
+[![Server 2](https://img.shields.io/badge/Server-2-000000?style=for-the-badge&logo=render&logoColor=46E3B7)](https://session-incr.onrender.com/)
+
+## Deploy
+
+| Platform | |
+|---|---|
+| DavexTech Host | [![Deploy to DavexTech Host](https://img.shields.io/badge/Deploy-DavexTech%20Host-111111?style=for-the-badge&logo=whatsapp&logoColor=white)](https://davextechhost.zone.id/dashboard/deploy?template=https%3A%2F%2Fgithub.com%2FDavex-254%2FDave-x-Bot) |
+| Heroku | [![Deploy to Heroku](https://img.shields.io/badge/Deploy-Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)](https://heroku.com/deploy?template=https://github.com/Davex-254/Dave-x-Bot) |
+| Railway | [![Deploy to Railway](https://img.shields.io/badge/Deploy-Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://railway.app/new/template?template=https://github.com/Davex-254/Dave-x-Bot) |
+| Render | [![Deploy to Render](https://img.shields.io/badge/Deploy-Render-000000?style=for-the-badge&logo=render&logoColor=46E3B7)](https://render.com/deploy?repo=https://github.com/Davex-254/Dave-x-Bot) |
+| Koyeb | [![Deploy to Koyeb](https://img.shields.io/badge/Deploy-Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white)](https://app.koyeb.com/deploy?type=git&repository=github.com/Davex-254/Dave-x-Bot&branch=main&name=dave-x) |
+| Replit | [![Run on Replit](https://img.shields.io/badge/Run-Replit-F26207?style=for-the-badge&logo=replit&logoColor=white)](https://replit.com/github/Davex-254/Dave-x-Bot) |
+
+Panels and VPS work too — upload the files, set your session, start.
+
+> **Panel users (Pterodactyl / Courtney-style panels): use Node 22 or newer.**
+> Many panels default to Node 20, and DAVE-X will crash on startup with it.
+> Before starting, open your panel → **Startup** → **Docker image** and change
+> **Nodejs 20** to **Nodejs 22** (or newer), then restart the server.
+> If the console says `WRONG NODE VERSION`, this is the fix.
+
+## Setup
+
+Set one variable and start:
+
+```env
+SESSION_ID=your-session-id-here
+```
+
+On Heroku, Railway, Render, Koyeb and Fly.io, add `SESSION_ID` in the platform's environment variables. On a panel or VPS, put it in `.env`.
+
+That's it. The launcher downloads the bot, installs what it needs, and keeps it updated automatically.
+
+## Features
+
+- 680+ commands — downloads, AI, group tools, stickers, games and more
+- Auto-updates, no manual reinstalls
+- Lightweight — runs on small free servers
+- View-once recovery, antidelete, antiedit
+- Rich mini-apps inside chat
+
+## Links
+
+- [WhatsApp Channel](https://whatsapp.com/channel/0029VbBg1P04dTnHggguA719)
+- [DAVE-X-ULTRA](https://github.com/Davex-254/DAVE-X-ULTRA)
+- [Host](https://davextechhost.zone.id)
+- [APIs](https://obitotechapis.devs.surf)
 
 ---
 
-### 👨‍💻 Author: **Dave Tech**
+<div align="center">
 
-> Built with passion by Dave Tech. Enjoying the bot? Check out my movies site for entertainment!  
-> 🎬 **Visit:** [**DAVEXMOVIES - Stream Movies & TV Shows**](https://www.davex-moviezone.zone.id)
+Developed by **Dave Tech**
 
-## 📌 Important Notes
-
-- On free panels set the session ID on .env
-- Incase bot not responding change session ID or redeploy 
-- Check the tutorial video above for detailed deployment guidance
-
-## ⭐ Support
-
-If you find this bot useful, please consider:
-- Starring the repository ⭐
-- Forking for your own use
-- Sharing with others
-- Watching the tutorial and leaving a comment
-
----
-
-**© 2026 Dave Tech. All rights reserved.**
+</div>
